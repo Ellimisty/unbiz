@@ -1,0 +1,9 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Potential node/build artifacts (if any are added later)
+node_modules/
+dist/
+build/
+.env

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unprofessional Business Services</title>
+    <meta name="description" content="Quirky, donation-based business services: Web Design, Merch, IT Help, Self Publishing, and AI Automation. You pay what's fair!">
+    
+    <!-- Open Graph for Social Sharing -->
+    <meta property="og:title" content="Unprofessional Business Services" />
+    <meta property="og:description" content="Anti-corporate IT, Design, & AI Services. Pay what you think is fair." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://unbis.example.com" />
+    <meta property="og:image" content="https://unbis.example.com/og-image.jpg" />
+
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Preload fonts to avoid layout shift -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@700&family=Courier+Prime:wght@700&family=Rubik+Mono+One&display=swap" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@700&family=Courier+Prime:wght@700&family=Rubik+Mono+One&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="cursor-trail" id="cursor-trail"></div>
+
+    <header class="hero scribble-border">
+        <!-- Text logo for screen readers vs visual -->
+        <div class="logo-box" aria-hidden="true">
+            <span class="letter" style="color: var(--neon-pink); transform: rotate(-10deg);">U</span><span class="letter" style="color: var(--neon-cyan); transform: rotate(15deg) translateY(-5px);">n</span><span class="letter" style="color: var(--neon-green); transform: rotate(-5deg) scale(1.2);">B</span><span class="letter" style="color: var(--purple); transform: rotate(20deg);">i</span><span class="letter" style="color: var(--red); transform: rotate(-15deg) translateY(5px);">S</span>
+        </div>
+        <span class="sr-only">Unprofessional Business Services</span>
+        
+        <!-- Decorative shapes hidden from screen readers -->
+        <div class="shape circle shape-1" aria-hidden="true"></div>
+        <div class="shape triangle shape-2" aria-hidden="true"></div>
+        <div class="shape square shape-3" aria-hidden="true"></div>
+        
+        <h1 class="glitch" data-text="UNPROFESSIONAL">UNPROFESSIONAL</h1>
+        <p class="sub-title">Business Services</p>
+        <p class="technical-tagline marker-font">"We're technically a business."</p>
+        <div class="tagline-container pop-out">
+            <p class="tagline">"Our model is donation based, so you always pay what you think is a fair price."</p>
+        </div>
+        <button class="cta-btn wobble" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Get Unprofessional Help!</button>
+    </header>
+
+    <main>
+        <section class="about section-box offset-shadow">
+            <h2 class="section-title marker-font">What are we?</h2>
+            <p>We're the anti-corporate solution to your digital nightmares. Why pay a suit $150/hr when you can pay us whatever feels right? We do the dirty work, you get the results. No jargon, no hidden fees, just raw, unadulterated service.</p>
+        </section>
+
+        <section class="services">
+            <h2 class="section-title blocky-font">Services We Offer (Probably)</h2>
+            <div class="service-grid">
+                
+                <div class="service-card rotate-left neon-border-1" tabindex="0">
+                    <h3>Web Design & Mgmt</h3>
+                    <p>We'll make you a site that doesn't suck. Or if you want it to look like this one, we can do that too. Plus, we'll keep it running.</p>
+                    <div class="sticker placeholder-sticker" aria-hidden="true">🌐</div>
+                </div>
+
+                <div class="service-card rotate-right solid-shadow border-dashed" tabindex="0">
+                    <h3>Merch Shop Setup</h3>
+                    <p>Got a sick logo? Wanna slap it on a mug? We'll set up your print-on-demand shop so you can start hustling.</p>
+                     <div class="sticker placeholder-sticker" aria-hidden="true">👕</div>
+                </div>
+
+                <div class="service-card rotate-left blob-bg" tabindex="0">
+                    <h3>General IT Help</h3>
+                    <p>"Have you tried turning it off and on again?" - If that didn't work, call us. Printers, routers, weird error messages... we got you.</p>
+                    <div class="sticker placeholder-sticker" aria-hidden="true">💻</div>
+                </div>
+
+                <div class="service-card rotate-right mixed-border gradient-bg" tabindex="0">
+                    <h3>Self Publishing</h3>
+                    <p>Wrote a book? Nice. We'll help you format it, get a cover that pops, and upload it to Amazon so your mom can buy a copy.</p>
+                    <div class="sticker placeholder-sticker" aria-hidden="true">📚</div>
+                </div>
+
+                <div class="service-card rotate-left zigzag-border" tabindex="0">
+                    <h3>Workflows</h3>
+                    <p>Tired of doing everything the hard way? We'll build you custom workflows so you can be properly lazy—working smarter, not harder.</p>
+                    <div class="sticker placeholder-sticker" aria-hidden="true">🛠️</div>
+                </div>
+
+                <div class="service-card rotate-right dotted-shadow" tabindex="0">
+                    <h3>Consulting</h3>
+                    <p>Pay me to tell you where you're being dumb and wrong. Honest feedback for people who actually want to get better.</p>
+                    <div class="sticker placeholder-sticker" aria-hidden="true">💡</div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contact" class="contact section-box tape-corner">
+            <h2 class="section-title crazy-font">Hit Us Up!</h2>
+            <p>Ready to embrace the chaos? Remember: You name the price. If you give us $0, we might judge you, but we'll still do the work.</p>
+            
+            <form class="contact-form" action="https://formspree.io/f/zacharid@gmail.com" method="POST">
+                <div class="form-group">
+                    <label for="name">Your Name (or alias)</label>
+                    <input type="text" id="name" name="name" required class="rough-input">
+                </div>
+                <div class="form-group">
+                    <label for="needs">What do you need?</label>
+                    <textarea id="needs" name="message" rows="4" required class="rough-input"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="price">What's a fair price? ($)</label>
+                    <input type="number" id="price" name="price" min="0" placeholder="0 = Bad Karma" class="rough-input">
+                </div>
+                <button type="submit" class="submit-btn hover-shake">SEND IT 🚀</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer patched">
+        <p>&copy; 2026 Unprofessional Business Services. <br> "We're technically a business."</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
